@@ -354,6 +354,7 @@ baseDatosTemas["anexoFinorganica"] = {
                 }
             ]
         },
+        /*
         "hidroxidos_peroxidos": {
             nombre: "Hidróxidos y peróxidos",
             problemas: [
@@ -456,6 +457,50 @@ baseDatosTemas["anexoFinorganica"] = {
                             <p><strong>f)</strong> Zn(OH)₂</p>
                             <p><strong>g)</strong> Cu₂O₂</p>
                             <p><strong>h)</strong> CuO₂</p>
+                        </div>
+                    `
+                }
+            ]
+        },
+        */
+       "hidroxidos_peroxidos": {
+            nombre: "Hidróxidos",
+            problemas: [
+                {
+                    titulo: "Hidróxidos",
+                    enunciado: `Nombra los siguientes compuestos utilizando los prefijos multiplicadores y los números de oxidación y formula según corresponda:<br>
+                    <table class="tabla-ejercicios">
+                        <thead>
+                            <tr>
+                                <th></th><th>Compuesto</th>
+                                <th></th><th>Compuesto</th>
+                                <th></th><th>Compuesto</th>
+                                <th></th><th>Compuesto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>a)</td><td>Al(OH)₃</td>
+                                <td>b)</td><td>Ni(OH)₃</td>
+                                <td>c)</td><td>CuOH</td>
+                                <td>d)</td><td>KOH</td>
+                            </tr>
+                            <tr>
+                                <td>m)</td><td>Co(OH)₂</td>
+                                <td>n)</td><td>Au(OH)₃</td>
+                                <td>ñ)</td><td>Be(OH)₂</td>
+                                <td>o)</td><td>NaOH</td>
+                            </tr>
+                            <tr>
+                                <td>a)</td><td>hidróxido de cobre(I)</td>
+                                <td>b)</td><td>dihidróxido de cinc</td>
+                                <td>c)</td><td>hidróxido de plata</td>
+                                <td>d)</td><td>hidróxido de calcio</td>
+                            </tr>
+                        </tbody>
+                    </table>`,
+                    solucion: `
+                        <div class='paso'>
                         </div>
                     `
                 }
