@@ -537,8 +537,8 @@ baseDatosTemas["anexoFinorganica"] = {
                                 <td>i)</td><td>HIO₄</td>
                             </tr>
                             <tr>
-                                <td>j)</td><td>HPO₃</td>
-                                <td>k)</td><td>H₂SiO₃</td>
+                                <td>j)</td><td>H₃PO₃</td>
+                                <td>k)</td><td>H₄SiO₄</td>
                                 <td>l)</td><td>H₃BO₃</td>
                             </tr>
                         </tbody>
