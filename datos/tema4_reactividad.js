@@ -159,37 +159,6 @@ baseDatosTemas["tema4"] = {
             nombre: "El mol y estequiometría",
             problemas: [
                 {
-                    titulo: "Conteo de un mol de átomos",
-                    enunciado: `Si cada persona pudiese contar 100 000 átomos por segundo y se reuniesen diez personas para contar átomos, ¿cuánto tiempo tardarían en contar un mol de átomos de hidrógeno?`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>10 personas cuentan 10 · 100 000 = 10⁶ átomos/s.</p>
-                            <p>t = 6,022 · 10²³ átomos / 10⁶ átomos/s = 6,022 · 10¹⁷ s ≈ 1,91 · 10¹⁰ años (unos 19 100 millones de años).</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Moles y masa de hierro",
-                    enunciado: `¿Qué masa de hierro hay en 2,5 mol de Fe? ¿Cuántos moles de hierro hay en 2,5 gramos de Fe?<br>
-                    <em>Dato: A<sub>r</sub>(Fe) = 55,85.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>m<sub>Fe</sub> = 2,5 mol · 55,85 g/mol = 139,63 g Fe.</p>
-                            <p>n<sub>Fe</sub> = 2,5 g / 55,85 g/mol = 0,0448 mol Fe.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Masa molar de un compuesto",
-                    enunciado: `¿Cuál es la masa molar de un compuesto en el que 2,11 · 10²⁴ moléculas poseen una masa de 224,24 g?`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>n = 2,11 · 10²⁴ / 6,022 · 10²³ = 3,504 mol.</p>
-                            <p>M(comp) = 224,24 g / 3,504 mol = 64 g·mol⁻¹.</p>
-                        </div>
-                    `
-                },
-                {
                     titulo: "Moléculas en un vaso de agua",
                     enunciado: `¿Cuántas moléculas de agua existen en un vaso de 200 mL de capacidad lleno de agua? (d<sub>agua</sub> = 1 kg·L⁻¹)<br>
                     <em>Datos: A<sub>r</sub>(H) = 1; A<sub>r</sub>(O) = 16.</em>`,
@@ -198,19 +167,6 @@ baseDatosTemas["tema4"] = {
                             <p>m = d · V = 1 g/mL · 200 mL = 200 g de H₂O.</p>
                             <p>n = 200 g / 18 g/mol = 11,11 mol.</p>
                             <p>N = 11,11 · 6,022 · 10²³ = 6,69 · 10²⁴ moléculas de H₂O.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Sensibilidad de una microbalanza",
-                    enunciado: `Las microbalanzas son instrumentos con una sensibilidad de 0,001 mg. Si medimos la menor cantidad posible de hierro, ¿cuántos átomos de hierro tenemos? ¿Y si fuera de diamante? ¿Y si fuera de oro?<br>
-                    <em>Datos: A<sub>r</sub>(Fe) = 55,85; A<sub>r</sub>(C) = 12; A<sub>r</sub>(Au) = 197.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>m = 0,001 mg = 10⁻⁶ g.</p>
-                            <p>- Hierro (M = 55,85 g/mol): N = (10⁻⁶ / 55,85) · 6,022 · 10²³ = 1,08 · 10¹⁶ átomos.</p>
-                            <p>- Diamante (C, M = 12 g/mol): N = (10⁻⁶ / 12) · 6,022 · 10²³ = 5,02 · 10¹⁶ átomos.</p>
-                            <p>- Oro (M = 197 g/mol): N = (10⁻⁶ / 197) · 6,022 · 10²³ = 3,06 · 10¹⁵ átomos.</p>
                         </div>
                     `
                 },
@@ -244,56 +200,12 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Concentración molar de nitrato de calcio",
-                    enunciado: `Se disuelven 4 g de nitrato de calcio (Ca(NO₃)₂) en 300 cc de agua. ¿Qué concentración molar se obtiene?<br>
-                    <em>Datos: A<sub>r</sub>(Ca) = 40; A<sub>r</sub>(N) = 14; A<sub>r</sub>(O) = 16.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>M(Ca(NO₃)₂) = 164 g/mol; n = 4 / 164 = 0,0244 mol; V = 0,3 L.</p>
-                            <p>[Ca(NO₃)₂] = 0,0244 / 0,3 = 8,13 · 10⁻² M.</p>
-                        </div>
-                    `
-                },
-                {
                     titulo: "Moles y masa molar en disolución",
                     enunciado: `¿Cuántos moles hay y cuál es la masa molar de un compuesto si al disolver 15 g en 250 mL se obtiene una disolución 0,5 M?`,
                     solucion: `
                         <div class='paso'>
                             <p>n = M · V = 0,5 M · 0,25 L = 0,125 mol.</p>
                             <p>M<sub>molar</sub> = 15 g / 0,125 mol = 120 g·mol⁻¹.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Volumen de nitrógeno en CN",
-                    enunciado: `¿Qué volumen ocupan 20 g de nitrógeno (N₂) en CN?<br>
-                    <em>Dato: A<sub>r</sub>(N) = 14.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>n = 20 g / 28 g/mol = 0,714 mol.</p>
-                            <p>V = 0,714 mol · 22,4 L/mol = 15,99 L.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Comparación de masa y volumen en CN",
-                    enunciado: `¿Dónde hay más masa: en 2,11 · 10²⁴ moléculas de NH₃ o de CO₂? ¿Qué volumen ocuparían en CN?<br>
-                    <em>Datos: A<sub>r</sub>(N) = 14; A<sub>r</sub>(H) = 1; A<sub>r</sub>(C) = 12; A<sub>r</sub>(O) = 16.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>n = 2,11 · 10²⁴ / 6,022 · 10²³ = 3,5 mol.</p>
-                            <p>m<sub>NH₃</sub> = 3,5 · 17 = 59,56 g NH₃; m<sub>CO₂</sub> = 3,5 · 44 = 154,17 g CO₂ (hay más masa en el CO₂).</p>
-                            <p>V<sub>NH₃</sub> = V<sub>CO₂</sub> = 3,5 · 22,4 = 78,4 L (en CN).</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Partículas de gas en un espray",
-                    enunciado: `¿Cuántas partículas de gas hay en un espray de 200 mL si está a una presión de 4 atm y 25 °C?`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>n = (p · V)/(R · T) = (4 · 0,2)/(0,082 · 298) = 0,0327 mol.</p>
-                            <p>N = 0,0327 · 6,022 · 10²³ = 1,97 · 10²² partículas.</p>
                         </div>
                     `
                 },
@@ -319,18 +231,6 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Volumen de almacenamiento de aire en CN",
-                    enunciado: `¿Qué volumen es necesario para almacenar 10 T de aire en CN? Ten en cuenta que la composición del aire es 79 % nitrógeno (N₂) y 21 % oxígeno (O₂).<br>
-                    <em>Datos: A<sub>r</sub>(N) = 14; A<sub>r</sub>(O) = 16.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>Masa molar media del aire: M<sub>aire</sub> = 0,79 · 28 + 0,21 · 32 = 28,84 g/mol.</p>
-                            <p>n = 10⁷ g / 28,84 g/mol = 346 740,6 mol.</p>
-                            <p>V = n · 22,4 L/mol = 7,77 · 10⁶ L = 7767 m³.</p>
-                        </div>
-                    `
-                },
-                {
                     titulo: "Gases conectados mediante espita",
                     enunciado: `Dos recipientes de 50 L conectados con una espita contienen 3 kg de oxígeno (O₂) y 3 kg de nitrógeno (N₂), ambos a 25 °C. ¿Qué presión tendrá cada uno antes y después de abrir la llave?<br>
                     <em>Datos: A<sub>r</sub>(O) = 16; A<sub>r</sub>(N) = 14.</em>`,
@@ -346,18 +246,6 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Formación de sulfuro de hierro(II)",
-                    enunciado: `¿Qué masa de sulfuro de hierro se forma al reaccionar 50 g de hierro (Fe) con azufre (S) en exceso si se obtiene sulfuro de hierro(II) (FeS)? ¿Qué cantidad de masa de azufre se ha utilizado?<br>
-                    <em>Datos: A<sub>r</sub>(Fe) = 55,85; A<sub>r</sub>(S) = 32.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>Reacción: Fe + S → FeS.</p>
-                            <p>n<sub>Fe</sub> = 50 g / 55,85 g/mol = 0,895 mol ⇒ n<sub>S</sub> = 0,895 mol; n<sub>FeS</sub> = 0,895 mol.</p>
-                            <p>m<sub>S</sub> = 0,895 · 32 = 28,65 g; m<sub>FeS</sub> = 50 + 28,65 = 78,65 g.</p>
-                        </div>
-                    `
-                },
-                {
                     titulo: "Calcinación del aluminio",
                     enunciado: `Calcula la masa de óxido de aluminio que se obtiene de la calcinación de 5,5 g de este metal.<br>
                     <em>Datos: A<sub>r</sub>(Al) = 27; A<sub>r</sub>(O) = 16.</em>`,
@@ -367,19 +255,6 @@ baseDatosTemas["tema4"] = {
                             <p>n<sub>Al</sub> = 5,5 g / 27 g/mol = 0,2037 mol.</p>
                             <p>n<sub>Al₂O₃</sub> = 0,2037 · 2/4 = 0,1019 mol.</p>
                             <p>m<sub>Al₂O₃</sub> = 0,1019 mol · 102 g/mol = 10,39 g.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Reducción de óxido de hierro(III)",
-                    enunciado: `¿Qué masa de óxido de hierro(III) necesitamos para producir 5 kg de hierro según esta reacción?<br>
-                    Fe₂O₃(s) + CO(g) → Fe(s) + CO₂(g)<br>
-                    <em>Datos: A<sub>r</sub>(Fe) = 55,85; A<sub>r</sub>(O) = 16.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>Reacción ajustada: Fe₂O₃(s) + 3 CO(g) → 2 Fe(s) + 3 CO₂(g).</p>
-                            <p>n<sub>Fe</sub> = 5000 / 55,85 = 89,53 mol ⇒ n<sub>Fe₂O₃</sub> = 89,53 / 2 = 44,76 mol.</p>
-                            <p>m<sub>Fe₂O₃</sub> = 44,76 · 159,7 = 7148 g = 7,15 kg Fe₂O₃.</p>
                         </div>
                     `
                 },
@@ -398,31 +273,6 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Neutralización de ácido nítrico",
-                    enunciado: `Se han vertido 12 mL de HNO₃ 0,15 M. ¿Qué masa de hidróxido de potasio (KOH) se necesita para neutralizarla?<br>
-                    <em>Datos: A<sub>r</sub>(K) = 39,1; A<sub>r</sub>(O) = 16; A<sub>r</sub>(H) = 1.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>Reacción: HNO₃ + KOH → KNO₃ + H₂O.</p>
-                            <p>n<sub>HNO₃</sub> = 0,15 M · 0,012 L = 0,0018 mol = n<sub>KOH</sub>.</p>
-                            <p>m<sub>KOH</sub> = 0,0018 mol · 56,1 g/mol = 0,10 g.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Neutralización de hidróxido de calcio",
-                    enunciado: `¿Qué masa de hidróxido de calcio (Ca(OH)₂) reacciona con 15 mL de ácido nítrico (HNO₃) 0,2 M?<br>
-                    HNO₃(aq) + Ca(OH)₂(aq) → Ca(NO₃)₂(aq) + H₂O(l)<br>
-                    <em>Datos: A<sub>r</sub>(Ca) = 40; A<sub>r</sub>(O) = 16; A<sub>r</sub>(H) = 1.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>Reacción ajustada: 2 HNO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2 H₂O.</p>
-                            <p>n<sub>HNO₃</sub> = 0,2 M · 0,015 L = 0,003 mol ⇒ n<sub>Ca(OH)₂</sub> = 0,0015 mol.</p>
-                            <p>m<sub>Ca(OH)₂</sub> = 0,0015 mol · 74 g/mol = 0,11 g.</p>
-                        </div>
-                    `
-                },
-                {
                     titulo: "Neutralización de hidróxido de magnesio",
                     enunciado: `Se desea neutralizar 3 g de hidróxido de magnesio (Mg(OH)₂) con ácido nítrico (HNO₃) de concentración 0,15 M. ¿Qué volumen de ácido es necesario si se obtiene nitrato de magnesio (Mg(NO₃)₂) y agua?<br>
                     <em>Datos: A<sub>r</sub>(Mg) = 24,3; A<sub>r</sub>(O) = 16; A<sub>r</sub>(H) = 1.</em>`,
@@ -436,20 +286,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Reacción de aluminio con ácido clorhídrico (I)",
-                    enunciado: `¿Cuánta masa de aluminio (Al) reacciona con 150 mL de HCl 0,2 M para producir AlCl₃ y H₂ gaseoso?<br>
-                    <em>Dato: A<sub>r</sub>(Al) = 27.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>Reacción: 2 Al + 6 HCl → 2 AlCl₃ + 3 H₂.</p>
-                            <p>n<sub>HCl</sub> = 0,2 M · 0,15 L = 0,03 mol.</p>
-                            <p>n<sub>Al</sub> = 0,03 · 2/6 = 0,01 mol.</p>
-                            <p>m<sub>Al</sub> = 0,01 mol · 27 g/mol = 0,27 g.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Reacción de aluminio con ácido clorhídrico (II)",
+                    titulo: "Reacción de aluminio con ácido clorhídrico",
                     enunciado: `Se ha hecho reaccionar 3,24 g de aluminio según la reacción:<br>
                     Al(s) + HCl(ac) → AlCl₃(ac) + H₂(g).<br>
                     a) ¿Qué volumen de H₂ se ha obtenido en CS?<br>
@@ -479,19 +316,6 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Obtención de hidrógeno a partir de cinc",
-                    enunciado: `Indica qué masa de cinc ha sido necesario añadir a una disolución de ácido clorhídrico (HCl), sabiendo que se han obtenido 25 litros de hidrógeno medidos a 700 mmHg y 35 °C según la reacción:<br>
-                    Zn + 2 HCl → ZnCl₂ + H₂<br>
-                    <em>Dato: A<sub>r</sub>(Zn) = 65,38.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>p = 700/760 = 0,921 atm; T = 308 K.</p>
-                            <p>n<sub>H₂</sub> = (p · V)/(R · T) = (0,921 · 25)/(0,082 · 308) = 0,9117 mol.</p>
-                            <p>n<sub>Zn</sub> = 0,9117 mol ⇒ m<sub>Zn</sub> = 0,9117 · 65,38 = 59,61 g.</p>
-                        </div>
-                    `
-                },
-                {
                     titulo: "Obtención de amoniaco (Proceso Haber-Bosch)",
                     enunciado: `Se desea obtener 50 L de amoniaco a 1,2 atm y 80 °C según el proceso Haber-Bosch (N₂ + 3 H₂ → 2 NH₃). ¿Qué masa de nitrógeno e hidrógeno es necesaria? ¿Qué volumen de cada gas se ha utilizado en las mismas condiciones?<br>
                     <em>Datos: A<sub>r</sub>(N) = 14; A<sub>r</sub>(H) = 1.</em>`,
@@ -500,21 +324,6 @@ baseDatosTemas["tema4"] = {
                             <p>n<sub>NH₃</sub> = (1,2 · 50)/(0,082 · 353) = 2,073 mol.</p>
                             <p>n<sub>N₂</sub> = 1,036 mol ⇒ m<sub>N₂</sub> = 1,036 · 28 = 29,02 g; V<sub>N₂</sub> = 50 / 2 = 25 L.</p>
                             <p>n<sub>H₂</sub> = 3,109 mol ⇒ m<sub>H₂</sub> = 3,109 · 2 = 6,22 g; V<sub>H₂</sub> = 50 · 3/2 = 75 L.</p>
-                        </div>
-                    `
-                },
-                {
-                    titulo: "Combustión de un depósito de gasolina",
-                    enunciado: `El octano (C₈H₁₈) es el principal componente de la gasolina. Determina el volumen de O₂ consumido y de CO₂ emitido en CN en la combustión de un depósito de 50 L de gasolina (solo octano) (densidad: ρ<sub>C₈H₁₈</sub> = 703 kg·m⁻³).<br>
-                    <em>Datos: A<sub>r</sub>(C) = 12; A<sub>r</sub>(H) = 1.</em>`,
-                    solucion: `
-                        <div class='paso'>
-                            <p>Reacción: 2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O.</p>
-                            <p>m = 0,703 kg/L · 50 L = 35 150 g.</p>
-                            <p>n<sub>C₈H₁₈</sub> = 35 150/114 = 308,33 mol.</p>
-                            <p>En CN (22,4 L/mol):</p>
-                            <p>- V<sub>O₂</sub> = 308,33 · 25/2 · 22,4 = 86 333 L.</p>
-                            <p>- V<sub>CO₂</sub> = 308,33 · 16/2 · 22,4 = 55 253 L.</p>
                         </div>
                     `
                 },
