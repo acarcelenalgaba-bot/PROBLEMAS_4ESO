@@ -2,9 +2,9 @@ if (typeof baseDatosTemas === 'undefined') {
     var baseDatosTemas = {};
 }
 
-baseDatosTemas["tema3"] = {
-    id: "tema3",
-    titulo: "Tema 3: Reactividad química",
+baseDatosTemas["tema4"] = {
+    id: "tema4",
+    titulo: "Tema 4: Reactividad química",
     deshabilitado: false,
     secciones: {
         "reaccion_leyes": {
