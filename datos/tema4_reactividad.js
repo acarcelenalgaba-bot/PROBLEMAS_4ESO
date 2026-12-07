@@ -96,10 +96,12 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Leyes ponderales: combinación de oxígeno y azufre",
                     enunciado: `En la tabla se muestran seis experimentos. ¿Cuántos compuestos aparecen?<br>
-                    <table class="tabla-ejercicios">
+                    <table class="tabla-datos" style="width: auto; table-layout: auto;">
                         <thead>
                             <tr>
-                                <th>Exp.</th><th>m<sub>O</sub> (g)</th><th>m<sub>S</sub> (g)</th>
+                                <th style="white-space: nowrap;">Exp.</th>
+                                <th style="white-space: nowrap;">m<sub>O</sub> (g)</th>
+                                <th style="white-space: nowrap;">m<sub>S</sub> (g)</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -127,9 +129,9 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Leyes ponderales con cobalto y oxígeno",
                     enunciado: `En el laboratorio haces reaccionar cobalto con oxígeno y obtienes los siguientes resultados:<br>
-                    <table class="tabla-ejercicios">
+                    <table class="tabla-datos" style="width: auto; table-layout: auto;">
                         <thead>
-                            <tr><th>Compuesto</th><th>m<sub>Co</sub> (g)</th><th>m<sub>Compuesto</sub> (g)</th></tr>
+                            <tr><th style="white-space: nowrap;">Compuesto</th><th style="white-space: nowrap;">m<sub>Co</sub> (g)</th><th style="white-space: nowrap;">m<sub>Compuesto</sub> (g)</th></tr>
                         </thead>
                         <tbody>
                             <tr><td>A</td><td>35,36</td><td>49,76</td></tr>

@@ -312,7 +312,39 @@
         .tabla-ejercicios td:nth-child(odd) { font-weight: bold; color: #e74c3c; width: 40px; }
         .tabla-ejercicios tr:nth-child(even), .tabla-ejercicios-solucion tr:nth-child(even) { background-color: #f9f9f9; }
 
+        /* Para tablas de datos numéricos (Exp., mO, mS, etc.) */
+        .tabla-datos {
+            width: auto;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
 
+        .tabla-datos th {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 16px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #e2e8f0;
+            white-space: nowrap; /* Evita que la cabecera salte de línea */
+        }
+
+        .tabla-datos td {
+            padding: 8px 16px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            color: #333333; /* Color normal, sin rojo */
+            white-space: nowrap;
+        }
+
+        /* Destaca solo la primera columna (Exp. / Compuesto) en negrita */
+        .tabla-datos td:first-child {
+            font-weight: bold;
+        }
+
+        .tabla-datos tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
 
     </style>
 </head>
