@@ -11,7 +11,7 @@ baseDatosTemas["tema4"] = {
             nombre: "La reacción química y leyes ponderales",
             problemas: [
                 {
-                    titulo: "Ajuste de reacciones químicas (Actividad 1)",
+                    titulo: "Ajuste de reacciones químicas",
                     enunciado: `Ajusta las siguientes reacciones:<br>
                     <table class="tabla-ejercicios">
                         <thead>
@@ -58,7 +58,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Leyes ponderales: combinación de oxígeno y azufre (Actividad 2)",
+                    titulo: "Leyes ponderales: combinación de oxígeno y azufre",
                     enunciado: `En la tabla se muestran seis experimentos. ¿Cuántos compuestos aparecen?<br>
                     <table class="tabla-ejercicios">
                         <thead>
@@ -94,7 +94,7 @@ baseDatosTemas["tema4"] = {
             nombre: "El mol y estequiometría",
             problemas: [
                 {
-                    titulo: "Conteo de un mol de átomos (Actividad 3)",
+                    titulo: "Conteo de un mol de átomos",
                     enunciado: `Si cada persona pudiese contar 100 000 átomos por segundo y se reuniesen diez personas para contar átomos, ¿cuánto tiempo tardarían en contar un mol de átomos de hidrógeno?`,
                     solucion: `
                         <div class='paso'>
@@ -104,7 +104,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Moléculas en un vaso de agua (Actividad 5)",
+                    titulo: "Moléculas en un vaso de agua",
                     enunciado: `¿Cuántas moléculas de agua existen en un vaso de 200 mL de capacidad lleno de agua? (d<sub>agua</sub> = 1 kg·L⁻¹)`,
                     solucion: `
                         <div class='paso'>
@@ -115,7 +115,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Cálculos de masa, moles, moléculas y átomos (Actividad 6)",
+                    titulo: "Cálculos de masa, moles, moléculas y átomos",
                     enunciado: `Para cada uno de los compuestos, completa una tabla que indique la masa, el número de moles, la cantidad de moléculas y el número de átomos de hidrógeno a partir de los datos suministrados:<br>
                     a) HF: 85 g<br>
                     b) H₂O: 4,25 mol<br>
@@ -131,7 +131,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Sensibilidad de una microbalanza (Actividad 7)",
+                    titulo: "Sensibilidad de una microbalanza",
                     enunciado: `Las microbalanzas son instrumentos con una sensibilidad de 0,001 mg. Si medimos la menor cantidad posible de hierro, ¿cuántos átomos de hierro tenemos? ¿Y si fuera de diamante? ¿Y si fuera de oro?`,
                     solucion: `
                         <div class='paso'>
@@ -143,7 +143,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Calcinación del aluminio (Actividad 8)",
+                    titulo: "Calcinación del aluminio",
                     enunciado: `Calcula la masa de óxido de aluminio que se obtiene de la calcinación de 5,5 g de este metal.`,
                     solucion: `
                         <div class='paso'>
@@ -155,7 +155,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Combustión de una bombona de butano (Actividad 9)",
+                    titulo: "Combustión de una bombona de butano",
                     enunciado: `La combustión de un compuesto orgánico produce CO₂ y agua. Halla la masa de oxígeno que reacciona con el butano de una botella de 13,4 kg y las masas de dióxido de carbono y de agua obtenidas.`,
                     solucion: `
                         <div class='paso'>
@@ -168,7 +168,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Neutralización de hidróxido de magnesio (Actividad 10)",
+                    titulo: "Neutralización de hidróxido de magnesio",
                     enunciado: `Se desea neutralizar 3 g de hidróxido de magnesio (Mg(OH)₂) con ácido nítrico (HNO₃) de concentración 0,15 M. ¿Qué volumen de ácido es necesario si se obtiene nitrato de magnesio (Mg(NO₃)₂) y agua?`,
                     solucion: `
                         <div class='paso'>
@@ -180,7 +180,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Reacción de aluminio con ácido clorhídrico (Actividad 11)",
+                    titulo: "Reacción de aluminio con ácido clorhídrico",
                     enunciado: `¿Cuánta masa de aluminio (Al) reacciona con 150 mL de HCl 0,2 M para producir AlCl₃ y H₂ gaseoso?`,
                     solucion: `
                         <div class='paso'>
@@ -192,7 +192,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Gases conectados mediante espita (Actividad 12)",
+                    titulo: "Gases conectados mediante espita",
                     enunciado: `Dos recipientes de 50 L conectados con una espita contienen 3 kg de oxígeno (O₂) y 3 kg de nitrógeno (N₂), ambos a 25 °C. ¿Qué presión tendrá cada uno antes y después de abrir la llave?`,
                     solucion: `
                         <div class='paso'>
@@ -206,7 +206,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Temperatura máxima de un espray de butano (Actividad 13)",
+                    titulo: "Temperatura máxima de un espray de butano",
                     enunciado: `Un espray de 300 mL contiene 72,5 g de butano (C₄H₁₀). Si la presión máxima que soporta es de 150 bares, ¿cuál es la máxima temperatura a la que puede estar expuesto?`,
                     solucion: `
                         <div class='paso'>
@@ -216,7 +216,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Volumen de almacenamiento de aire en CN (Actividad 14)",
+                    titulo: "Volumen de almacenamiento de aire en CN",
                     enunciado: `¿Qué volumen es necesario para almacenar 10 T de aire en CN? Ten en cuenta que la composición del aire es 79 % nitrógeno (N₂) y 21 % oxígeno (O₂).`,
                     solucion: `
                         <div class='paso'>
@@ -227,7 +227,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Combustión de un depósito de gasolina (Actividad 15)",
+                    titulo: "Combustión de un depósito de gasolina",
                     enunciado: `El octano (C₈H₁₈) es el principal componente de la gasolina. Determina el volumen de O₂ consumido y de CO₂ emitido en la combustión de un depósito de 50 L de gasolina (solo octano) (densidad: ρ<sub>C₈H₁₈</sub> = 703 kg·m⁻³).`,
                     solucion: `
                         <div class='paso'>
@@ -241,7 +241,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Obtención de hidrógeno a partir de cinc (Actividad 16)",
+                    titulo: "Obtención de hidrógeno a partir de cinc",
                     enunciado: `Indica qué masa de cinc ha sido necesario añadir a una disolución de ácido clorhídrico (HCl), sabiendo que se han obtenido 25 litros de hidrógeno medidos a 700 mmHg y 35 °C según la reacción:<br>
                     Zn + 2 HCl → ZnCl₂ + H₂`,
                     solucion: `
@@ -258,7 +258,7 @@ baseDatosTemas["tema4"] = {
             nombre: "Termoquímica y cinética química",
             problemas: [
                 {
-                    titulo: "Niveles energéticos de compuestos (Actividad 17)",
+                    titulo: "Niveles energéticos de compuestos",
                     enunciado: `Determina los niveles energéticos de CO₂, HCN, butano (C₄H₁₀) y etileno (CH₂=CH₂). Utiliza el diagrama de Lewis para obtener los tipos de enlace.`,
                     solucion: `
                         <div class='paso'>
@@ -271,7 +271,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Diagramas energéticos: endotérmicas y exotérmicas (Actividad 19)",
+                    titulo: "Diagramas energéticos: endotérmicas y exotérmicas",
                     enunciado: `Para las siguientes reacciones realiza un diagrama energético e indica si son endotérmicas o exotérmicas. ¿Podemos utilizar algunas como combustible?<br>
                     a) C₂H₄ + H₂ → C₂H₆  Q = -132 kJ<br>
                     b) 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O  Q = -2878,9 kJ<br>
@@ -286,7 +286,7 @@ baseDatosTemas["tema4"] = {
                         </div>
                     `
                 },
-                {
+                /*{
                     titulo: "Calor de hidrogenación del propeno (Actividad 20)",
                     enunciado: `Calcula qué cantidad de calor se absorbe o desprende en la hidrogenación de 1 g de propeno para obtener propano según la reacción:<br>
                     CH₂=CH-CH₃ + H₂ → CH₃-CH₂-CH₃`,
@@ -297,9 +297,10 @@ baseDatosTemas["tema4"] = {
                             <p>Para 1 g de propeno (M = 42 g/mol): n = 1/42 mol ⇒ Q = -119/42 = -2,83 kJ (se desprenden).</p>
                         </div>
                     `
-                }
+                }*/
             ]
         },
+        /*
         "acido_base_entorno": {
             nombre: "Ácido-base y química en nuestro entorno",
             problemas: [
@@ -372,11 +373,12 @@ baseDatosTemas["tema4"] = {
                 }
             ]
         },
+        */
         "actividades_basicas": {
             nombre: "Actividades finales: Básicas",
             problemas: [
                 {
-                    titulo: "Actividad final 1: Ajuste de reacciones",
+                    titulo: "Ajuste de reacciones",
                     enunciado: `Ajusta las siguientes reacciones:<br>
                     <table class="tabla-ejercicios">
                         <thead>
@@ -412,7 +414,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 3: Leyes ponderales con cobalto y oxígeno",
+                    titulo: "Leyes ponderales con cobalto y oxígeno",
                     enunciado: `En el laboratorio haces reaccionar cobalto con oxígeno y obtienes los siguientes resultados:<br>
                     <table class="tabla-ejercicios">
                         <thead>
@@ -436,7 +438,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 4: Moles y masa de hierro",
+                    titulo: "Moles y masa de hierro",
                     enunciado: `¿Qué masa de hierro hay en 2,5 mol de Fe? ¿Cuántos moles de hierro hay en 2,5 gramos de Fe?`,
                     solucion: `
                         <div class='paso'>
@@ -445,7 +447,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 5: Comparación de masa y volumen en CN",
+                    titulo: "Comparación de masa y volumen en CN",
                     enunciado: `¿Dónde hay más masa: en 2,11 · 10²⁴ moléculas de NH₃ o de CO₂? ¿Qué volumen ocuparían en CN?`,
                     solucion: `
                         <div class='paso'>
@@ -454,7 +456,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 6: Comparación de moléculas y átomos de H",
+                    titulo: "Comparación de moléculas y átomos de H",
                     enunciado: `Se toman 20 g de H₃PO₄, HPO₃, H₂SO₄, HI. ¿Dónde hay más moléculas? ¿Y átomos de H?`,
                     solucion: `
                         <div class='paso'>
@@ -463,7 +465,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 7: Masa molar de un compuesto",
+                    titulo: "Masa molar de un compuesto",
                     enunciado: `¿Cuál es la masa molar de un compuesto en el que 2,11 · 10²⁴ moléculas poseen una masa de 224,24 g?`,
                     solucion: `
                         <div class='paso'>
@@ -472,7 +474,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 8: Reducción de óxido de hierro(III)",
+                    titulo: "Reducción de óxido de hierro(III)",
                     enunciado: `¿Qué masa de óxido de hierro(III) necesitamos para producir 5 kg de hierro según esta reacción?<br>
                     Fe₂O₃(s) + CO(g) → Fe(s) + CO₂(g)`,
                     solucion: `
@@ -483,7 +485,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 9: Reacción de aluminio con ácido clorhídrico",
+                    titulo: "Reacción de aluminio con ácido clorhídrico",
                     enunciado: `Se ha hecho reaccionar 3,24 g de aluminio según la reacción:<br>
                     Al(s) + HCl(ac) → AlCl₃(ac) + H₂(g).<br>
                     a) ¿Qué volumen de H₂ se ha obtenido en CS?<br>
@@ -495,7 +497,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 10: Concentración molar de nitrato de calcio",
+                    titulo: "Concentración molar de nitrato de calcio",
                     enunciado: `Se disuelven 4 g de nitrato de calcio (Ca(NO₃)₂) en 300 cc de agua. ¿Qué concentración molar se obtiene?`,
                     solucion: `
                         <div class='paso'>
@@ -504,7 +506,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 11: Moles y masa molar en disolución",
+                    titulo: "Moles y masa molar en disolución",
                     enunciado: `¿Cuántos moles hay y cuál es la masa molar de un compuesto si al disolver 15 g en 250 mL se obtiene una disolución 0,5 M?`,
                     solucion: `
                         <div class='paso'>
@@ -513,7 +515,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 12: Volumen de nitrógeno en CN",
+                    titulo: "Volumen de nitrógeno en CN",
                     enunciado: `¿Qué volumen ocupan 20 g de nitrógeno (N₂) en CN?`,
                     solucion: `
                         <div class='paso'>
@@ -522,7 +524,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 13: Partículas de gas en un espray",
+                    titulo: "Partículas de gas en un espray",
                     enunciado: `¿Cuántas partículas de gas hay en un espray de 200 mL si está a una presión de 4 atm y 25 °C?`,
                     solucion: `
                         <div class='paso'>
@@ -531,7 +533,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 14: Moles y masa molar de un gas",
+                    titulo: "Moles y masa molar de un gas",
                     enunciado: `A 15 °C y 1,2 atm de presión, 40 g de un gas ocupan un volumen de 49,2 L. ¿Cuántos moles de gas se tienen? ¿Cuál es la masa molar del gas?`,
                     solucion: `
                         <div class='paso'>
@@ -540,7 +542,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 15: Neutralización de hidróxido de calcio",
+                    titulo: "Neutralización de hidróxido de calcio",
                     enunciado: `¿Qué masa de hidróxido de calcio (Ca(OH)₂) reacciona con 15 mL de ácido nítrico (HNO₃) 0,2 M?<br>
                     HNO₃(aq) + Ca(OH)₂(aq) → Ca(NO₃)₂(aq) + H₂O(l)`,
                     solucion: `
@@ -550,7 +552,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 16: Neutralización de carbonato de potasio",
+                    titulo: "Neutralización de carbonato de potasio",
                     enunciado: `Si al neutralizar carbonato de potasio (K₂CO₃) con ácido clorhídrico se obtiene un volumen de CO₂ de 200 mL en CN, ¿qué masa de carbonato y qué volumen de ácido 0,4 M se ha utilizado?<br>
                     K₂CO₃(s) + HCl(ac) → KCl(ac) + H₂O(l) + CO₂(g)`,
                     solucion: `
@@ -560,7 +562,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 18: Completar gráficas termoquímicas",
+                    titulo: "Completar gráficas termoquímicas",
                     enunciado: `Completa la gráfica termoquímica en cada caso a partir de los datos indicados. Indica si es endotérmica o exotérmica:<br>
                     a) Reactivos en E = 250 kJ·mol⁻¹, Q = -150 kJ.<br>
                     b) Productos en E = 300 kJ·mol⁻¹, Q = 250 kJ.`,
@@ -572,7 +574,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 19: Fotosíntesis y respiración",
+                    titulo: "Fotosíntesis y respiración",
                     enunciado: `Realiza un diagrama energético para la fotosíntesis si se absorben 2813,1 kJ según la reacción:<br>
                     6 CO₂(g) + 6 H₂O(l) → C₆H₁₂O₆(s) + 6 O₂(g).<br>
                     El camino inverso es la respiración. ¿Cuál es su diagrama energético y qué calor se pone de manifiesto?`,
@@ -583,7 +585,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 20: Energías de enlace en la síntesis del amoniaco",
+                    titulo: "Energías de enlace en la síntesis del amoniaco",
                     enunciado: `Dadas estas energías en kJ·mol⁻¹ de enlace: H-H: 436; N≡N: 946; N-H: 390, calcula:<br>
                     a) Las energías de los compuestos N₂, H₂, NH₃.<br>
                     b) Determina la energía implicada en la formación del amoniaco (NH₃): N₂(g) + 3 H₂(g) → 2 NH₃(g).<br>
@@ -597,7 +599,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 23: pH de disolución de HCl",
+                    titulo: "pH de disolución de HCl",
                     enunciado: `¿Qué pH posee una disolución 0,2 M de HCl?`,
                     solucion: `
                         <div class='paso'>
@@ -606,7 +608,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 24: Neutralización de ácido nítrico",
+                    titulo: "Neutralización de ácido nítrico",
                     enunciado: `Se han vertido 12 mL de HNO₃ 0,15 M. ¿Qué masa de hidróxido de potasio (KOH) se necesita para neutralizarla?`,
                     solucion: `
                         <div class='paso'>
@@ -615,7 +617,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 26: Obtención de amoniaco (Proceso Haber-Bosch)",
+                    titulo: "Obtención de amoniaco (Proceso Haber-Bosch)",
                     enunciado: `Se desea obtener 50 L de amoniaco a 1,2 atm y 80 °C según el proceso Haber-Bosch. ¿Qué masa de nitrógeno e hidrógeno es necesaria? ¿Qué volumen de cada gas se ha utilizado en las mismas condiciones?`,
                     solucion: `
                         <div class='paso'>
@@ -624,7 +626,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 28: Formación de sulfuro de hierro(II)",
+                    titulo: "Formación de sulfuro de hierro(II)",
                     enunciado: `¿Qué masa de sulfuro de hierro se forma al reaccionar 50 g de hierro (Fe) con azufre (S) en exceso si se obtiene sulfuro de hierro(II) (FeS)? ¿Qué cantidad de masa de azufre se ha utilizado?`,
                     solucion: `
                         <div class='paso'>
@@ -633,7 +635,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 29: Cálculo de energía de enlace H-O",
+                    titulo: "Cálculo de energía de enlace H-O",
                     enunciado: `Halla la energía de enlace H-O sabiendo que la energía desprendida en la formación de agua según la siguiente reacción es de -481 kJ, y que la energía de enlace para H-H es de -436 kJ·mol⁻¹ y para O=O es de -499 kJ·mol⁻¹:<br>
                     2 H₂(g) + O₂(g) → 2 H₂O(g)`,
                     solucion: `
@@ -643,7 +645,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 30: Calor de formación del cloruro de hidrógeno",
+                    titulo: "Calor de formación del cloruro de hidrógeno",
                     enunciado: `Calcula el calor implicado en la reacción entre el hidrógeno y el cloro para obtener cloruro de hidrógeno:<br>
                     H₂(g) + Cl₂(g) → 2 HCl(g).<br>
                     Si las energías de enlace son, en kJ·mol⁻¹: H-H: 436; Cl-Cl: 244; H-Cl: 430.`,
@@ -654,7 +656,7 @@ baseDatosTemas["tema4"] = {
                     `
                 },
                 {
-                    titulo: "Actividad final 31: Combustión de pentano",
+                    titulo: "Combustión de pentano",
                     enunciado: `Un recipiente con pentano (densidad 626 kg/m³) se pone a arder desprendiendo 1500 L de CO₂ medidos a 1,2 atm y 55 °C. ¿Qué volumen de pentano había en el recipiente?`,
                     solucion: `
                         <div class='paso'>
@@ -664,6 +666,7 @@ baseDatosTemas["tema4"] = {
                 }
             ]
         },
+        /*
         "actividades_consolidacion": {
             nombre: "Actividades finales: Consolidación",
             problemas: [
@@ -857,5 +860,6 @@ baseDatosTemas["tema4"] = {
                 }
             ]
         }
+        */
     }
 };
