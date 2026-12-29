@@ -143,7 +143,8 @@ baseDatosTemas["tema4"] = {
                         </tbody>
                     </table>
                     a) ¿Qué masa de oxígeno reacciona en cada caso?<br>
-                    b) ¿Cuántos compuestos diferentes has obtenido?`,
+                    b) ¿Cuántos compuestos diferentes has obtenido?
+                    <br> <strong>Solución: a) A: 14,4 g; B: 24,0 g; C: 72,0 g; D: 20,8 g; E: 128,0 g. b) Se obtienen tres compuestos diferentes: uno formado en A y B; otro en C y E; y un tercero en D.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>a) Por la ley de conservación de la masa, m<sub>O</sub> = m<sub>Compuesto</sub> - m<sub>Co</sub>:</p>
@@ -164,7 +165,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Moléculas en un vaso de agua",
                     enunciado: `¿Cuántas moléculas de agua existen en un vaso de 200 mL de capacidad lleno de agua? (d<sub>agua</sub> = 1 kg·L⁻¹)<br>
-                    <em>Datos: A<sub>r</sub>(H) = 1; A<sub>r</sub>(O) = 16.</em>`,
+                    <em>Datos: A<sub>r</sub>(H) = 1; A<sub>r</sub>(O) = 16.</em>
+                    <br> <strong>Solución: 6,69 · 10²⁴ moléculas de H₂O.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>m = d · V = 1 g/mL · 200 mL = 200 g de H₂O.</p>
@@ -180,7 +182,8 @@ baseDatosTemas["tema4"] = {
                     b) H₂O: 4,25 mol<br>
                     c) NH₃: 2,559 · 10²⁴ moléculas<br>
                     d) CH₄: 1,237 · 10²⁵ átomos de H<br>
-                    <em>Datos: A<sub>r</sub>(H) = 1; A<sub>r</sub>(F) = 19; A<sub>r</sub>(O) = 16; A<sub>r</sub>(N) = 14; A<sub>r</sub>(C) = 12.</em>`,
+                    <em>Datos: A<sub>r</sub>(H) = 1; A<sub>r</sub>(F) = 19; A<sub>r</sub>(O) = 16; A<sub>r</sub>(N) = 14; A<sub>r</sub>(C) = 12.</em>
+                    <br> <strong>Solución: a) HF: 4,25 mol, 2,56 · 10²⁴ moléculas, 2,56 · 10²⁴ átomos de H. b) H₂O: 76,5 g, 2,56 · 10²⁴ moléculas, 5,12 · 10²⁴ átomos de H. c) NH₃: 4,25 mol, 72,25 g, 7,68 · 10²⁴ átomos de H. d) CH₄: 3,09 · 10²⁴ moléculas, 5,135 mol, 82,16 g.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p><strong>a)</strong> <strong>HF</strong> (M = 20 g/mol): n = 4,25 mol; N<sub>moléculas</sub> = 2,56 · 10²⁴; N<sub>átomos H</sub> = 2,56 · 10²⁴.</p>
@@ -193,7 +196,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Comparación de moléculas y átomos de H",
                     enunciado: `Se toman 20 g de H₃PO₄, HPO₃, H₂SO₄, HI. ¿Dónde hay más moléculas? ¿Y átomos de H?<br>
-                    <em>Datos: A<sub>r</sub>(H) = 1; A<sub>r</sub>(P) = 31; A<sub>r</sub>(O) = 16; A<sub>r</sub>(S) = 32; A<sub>r</sub>(I) = 126,9.</em>`,
+                    <em>Datos: A<sub>r</sub>(H) = 1; A<sub>r</sub>(P) = 31; A<sub>r</sub>(O) = 16; A<sub>r</sub>(S) = 32; A<sub>r</sub>(I) = 126,9.</em>
+                    <br> <strong>Solución: Hay más moléculas en HPO₃ (1,51 · 10²³ moléculas) y más átomos de H en H₃PO₄ (3,69 · 10²³ átomos de H).</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Masas molares: M(H₃PO₄) = 98 g/mol; M(HPO₃) = 80 g/mol; M(H₂SO₄) = 98 g/mol; M(HI) = 127,9 g/mol.</p>
@@ -204,7 +208,8 @@ baseDatosTemas["tema4"] = {
                 },
                 {
                     titulo: "Moles y masa molar en disolución",
-                    enunciado: `¿Cuántos moles hay y cuál es la masa molar de un compuesto si al disolver 15 g en 250 mL se obtiene una disolución 0,5 M?`,
+                    enunciado: `¿Cuántos moles hay y cuál es la masa molar de un compuesto si al disolver 15 g en 250 mL se obtiene una disolución 0,5 M?
+                    <br> <strong>Solución: 0,125 mol y 120 g·mol⁻¹.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>n = M · V = 0,5 M · 0,25 L = 0,125 mol.</p>
@@ -214,7 +219,8 @@ baseDatosTemas["tema4"] = {
                 },
                 {
                     titulo: "Moles y masa molar de un gas",
-                    enunciado: `A 15 °C y 1,2 atm de presión, 40 g de un gas ocupan un volumen de 49,2 L. ¿Cuántos moles de gas se tienen? ¿Cuál es la masa molar del gas?`,
+                    enunciado: `A 15 °C y 1,2 atm de presión, 40 g de un gas ocupan un volumen de 49,2 L. ¿Cuántos moles de gas se tienen? ¿Cuál es la masa molar del gas?
+                    <br> <strong>Solución: 2,5 mol y 16 g·mol⁻¹.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>n = (p · V)/(R · T) = (1,2 · 49,2)/(0,082 · 288) = 2,5 mol.</p>
@@ -225,7 +231,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Temperatura máxima de un espray de butano",
                     enunciado: `Un espray de 300 mL contiene 72,5 g de butano (C₄H₁₀). Si la presión máxima que soporta es de 150 bares, ¿cuál es la máxima temperatura a la que puede estar expuesto?<br>
-                    <em>Datos: A<sub>r</sub>(C) = 12; A<sub>r</sub>(H) = 1; 1 atm = 1,013 bar.</em>`,
+                    <em>Datos: A<sub>r</sub>(C) = 12; A<sub>r</sub>(H) = 1; 1 atm = 1,013 bar.</em>
+                    <br> <strong>Solución: 433,4 K (160,4 °C).</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>p = 150/1,013 = 148,08 atm; V = 0,3 L; n = 72,5/58 = 1,25 mol.</p>
@@ -236,7 +243,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Gases conectados mediante espita",
                     enunciado: `Dos recipientes de 50 L conectados con una espita contienen 3 kg de oxígeno (O₂) y 3 kg de nitrógeno (N₂), ambos a 25 °C. ¿Qué presión tendrá cada uno antes y después de abrir la llave?<br>
-                    <em>Datos: A<sub>r</sub>(O) = 16; A<sub>r</sub>(N) = 14.</em>`,
+                    <em>Datos: A<sub>r</sub>(O) = 16; A<sub>r</sub>(N) = 14.</em>
+                    <br> <strong>Solución: Antes de abrir: p<sub>O₂</sub> = 45,82 atm y p<sub>N₂</sub> = 52,36 atm. Después de abrir: p<sub>O₂</sub> = 22,91 atm, p<sub>N₂</sub> = 26,18 atm y p<sub>total</sub> = 49,09 atm.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>T = 298 K.</p>
@@ -251,7 +259,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Calcinación del aluminio",
                     enunciado: `Calcula la masa de óxido de aluminio que se obtiene de la calcinación de 5,5 g de este metal.<br>
-                    <em>Datos: A<sub>r</sub>(Al) = 27; A<sub>r</sub>(O) = 16.</em>`,
+                    <em>Datos: A<sub>r</sub>(Al) = 27; A<sub>r</sub>(O) = 16.</em>
+                    <br> <strong>Solución: 10,39 g de Al₂O₃.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Reacción ajustada: 4 Al + 3 O₂ → 2 Al₂O₃.</p>
@@ -264,7 +273,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Combustión de una bombona de butano",
                     enunciado: `La combustión de un compuesto orgánico produce CO₂ y agua. Halla la masa de oxígeno que reacciona con el butano (C₄H₁₀) de una botella de 13,4 kg y las masas de dióxido de carbono y de agua obtenidas.<br>
-                    <em>Datos: A<sub>r</sub>(C) = 12; A<sub>r</sub>(H) = 1; A<sub>r</sub>(O) = 16.</em>`,
+                    <em>Datos: A<sub>r</sub>(C) = 12; A<sub>r</sub>(H) = 1; A<sub>r</sub>(O) = 16.</em>
+                    <br> <strong>Solución: m<sub>O₂</sub> = 48,06 kg; m<sub>CO₂</sub> = 40,66 kg; m<sub>H₂O</sub> = 20,79 kg.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Reacción: 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.</p>
@@ -278,7 +288,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Neutralización de hidróxido de magnesio",
                     enunciado: `Se desea neutralizar 3 g de hidróxido de magnesio (Mg(OH)₂) con ácido nítrico (HNO₃) de concentración 0,15 M. ¿Qué volumen de ácido es necesario si se obtiene nitrato de magnesio (Mg(NO₃)₂) y agua?<br>
-                    <em>Datos: A<sub>r</sub>(Mg) = 24,3; A<sub>r</sub>(O) = 16; A<sub>r</sub>(H) = 1.</em>`,
+                    <em>Datos: A<sub>r</sub>(Mg) = 24,3; A<sub>r</sub>(O) = 16; A<sub>r</sub>(H) = 1.</em>
+                    <br> <strong>Solución: 0,686 L (686 mL).</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Reacción: Mg(OH)₂ + 2 HNO₃ → Mg(NO₃)₂ + 2 H₂O.</p>
@@ -294,7 +305,8 @@ baseDatosTemas["tema4"] = {
                     Al(s) + HCl(ac) → AlCl₃(ac) + H₂(g).<br>
                     a) ¿Qué volumen de H₂ se ha obtenido en CS?<br>
                     b) ¿Qué volumen de disolución HCl 2 M se ha utilizado?<br>
-                    <em>Dato: A<sub>r</sub>(Al) = 27.</em>`,
+                    <em>Dato: A<sub>r</sub>(Al) = 27.</em>
+                    <br> <strong>Solución: a) 4,4 L de H₂. b) 0,18 L (180 mL) de HCl.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Reacción ajustada: 2 Al(s) + 6 HCl(ac) → 2 AlCl₃(ac) + 3 H₂(g).</p>
@@ -308,7 +320,8 @@ baseDatosTemas["tema4"] = {
                     titulo: "Neutralización de carbonato de potasio",
                     enunciado: `Si al neutralizar carbonato de potasio (K₂CO₃) con ácido clorhídrico se obtiene un volumen de CO₂ de 200 mL en CN, ¿qué masa de carbonato y qué volumen de ácido 0,4 M se ha utilizado?<br>
                     K₂CO₃(s) + HCl(ac) → KCl(ac) + H₂O(l) + CO₂(g)<br>
-                    <em>Datos: A<sub>r</sub>(K) = 39,1; A<sub>r</sub>(C) = 12; A<sub>r</sub>(O) = 16.</em>`,
+                    <em>Datos: A<sub>r</sub>(K) = 39,1; A<sub>r</sub>(C) = 12; A<sub>r</sub>(O) = 16.</em>
+                    <br> <strong>Solución: 1,234 g de K₂CO₃ y 0,0446 L (44,6 mL) de HCl.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Reacción ajustada: K₂CO₃(s) + 2 HCl(ac) → 2 KCl(ac) + H₂O(l) + CO₂(g).</p>
@@ -321,7 +334,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Obtención de amoniaco (Proceso Haber-Bosch)",
                     enunciado: `Se desea obtener 50 L de amoniaco a 1,2 atm y 80 °C según el proceso Haber-Bosch (N₂ + 3 H₂ → 2 NH₃). ¿Qué masa de nitrógeno e hidrógeno es necesaria? ¿Qué volumen de cada gas se ha utilizado en las mismas condiciones?<br>
-                    <em>Datos: A<sub>r</sub>(N) = 14; A<sub>r</sub>(H) = 1.</em>`,
+                    <em>Datos: A<sub>r</sub>(N) = 14; A<sub>r</sub>(H) = 1.</em>
+                    <br> <strong>Solución: N₂: 29,02 g (25 L); H₂: 6,22 g (75 L).</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>n<sub>NH₃</sub> = (1,2 · 50)/(0,082 · 353) = 2,073 mol.</p>
@@ -333,7 +347,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Combustión de pentano",
                     enunciado: `Un recipiente con pentano (C₅H₁₂, densidad 626 kg/m³) se pone a arder desprendiendo 1500 L de CO₂ medidos a 1,2 atm y 55 °C. ¿Qué volumen de pentano había en el recipiente?<br>
-                    <em>Datos: A<sub>r</sub>(C) = 12; A<sub>r</sub>(H) = 1.</em>`,
+                    <em>Datos: A<sub>r</sub>(C) = 12; A<sub>r</sub>(H) = 1.</em>
+                    <br> <strong>Solución: 1,54 L (≈ 1,5 L) de pentano.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Reacción: C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O.</p>
@@ -352,7 +367,8 @@ baseDatosTemas["tema4"] = {
                     titulo: "Completar gráficas termoquímicas",
                     enunciado: `Completa la gráfica termoquímica en cada caso a partir de los datos indicados. Indica si es endotérmica o exotérmica:<br>
                     a) Reactivos en E = 250 kJ·mol⁻¹, Q = -150 kJ.<br>
-                    b) Productos en E = 300 kJ·mol⁻¹, Q = 250 kJ.`,
+                    b) Productos en E = 300 kJ·mol⁻¹, Q = 250 kJ.
+                    <br> <strong>Solución: a) E<sub>productos</sub> = 100 kJ·mol⁻¹, proceso exotérmico. b) E<sub>reactivos</sub> = 50 kJ·mol⁻¹, proceso endotérmico.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>a) E<sub>productos</sub> = 250 - 150 = 100 kJ·mol⁻¹. Proceso <strong>exotérmico</strong>.</p>
@@ -366,7 +382,8 @@ baseDatosTemas["tema4"] = {
                     a) C₂H₄ + H₂ → C₂H₆  Q = -132 kJ<br>
                     b) 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O  Q = -2878,9 kJ<br>
                     c) 2 NH₃ → N₂ + 3 H₂  Q = +92,4 kJ<br>
-                    d) HCl + NaOH → NaCl + H₂O  Q = -57,3 kJ`,
+                    d) HCl + NaOH → NaCl + H₂O  Q = -57,3 kJ
+                    <br> <strong>Solución: a) Exotérmica; b) Exotérmica (se utiliza como combustible por la gran cantidad de calor desprendido); c) Endotérmica; d) Exotérmica.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>- a) <strong>Exotérmica</strong> (Q &lt; 0, productos por debajo de reactivos).</p>
@@ -380,7 +397,8 @@ baseDatosTemas["tema4"] = {
                     titulo: "Fotosíntesis y respiración",
                     enunciado: `Realiza un diagrama energético para la fotosíntesis si se absorben 2813,1 kJ según la reacción:<br>
                     6 CO₂(g) + 6 H₂O(l) → C₆H₁₂O₆(s) + 6 O₂(g).<br>
-                    El camino inverso es la respiración. ¿Cuál es su diagrama energético y qué calor se pone de manifiesto?`,
+                    El camino inverso es la respiración. ¿Cuál es su diagrama energético y qué calor se pone de manifiesto?
+                    <br> <strong>Solución: La fotosíntesis es endotérmica (Q = +2813,1 kJ) y la respiración es exotérmica (Q = -2813,1 kJ).</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>La fotosíntesis es endotérmica (Q = +2813,1 kJ, productos más altos que reactivos). La respiración es el proceso inverso y exotérmico, desprendiendo Q = -2813,1 kJ.</p>
@@ -390,7 +408,8 @@ baseDatosTemas["tema4"] = {
                 {
                     titulo: "Niveles energéticos de compuestos",
                     enunciado: `Determina los niveles energéticos de CO₂, HCN, butano (C₄H₁₀) y etileno (CH₂=CH₂). Utiliza el diagrama de Lewis para obtener los tipos de enlace.<br>
-                    <em>Datos de energías de enlace (en kJ·mol⁻¹): C=O: 802; H-C: 414; C≡N: 891; C-C: 347; C=C: 620.</em>`,
+                    <em>Datos de energías de enlace (en kJ·mol⁻¹): C=O: 802; H-C: 414; C≡N: 891; C-C: 347; C=C: 620.</em>
+                    <br> <strong>Solución: CO₂: -1604 kJ·mol⁻¹; HCN: -1305 kJ·mol⁻¹; Butano: -5181 kJ·mol⁻¹; Etileno: -2276 kJ·mol⁻¹.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Usando las energías de enlace facilitadas (en kJ·mol⁻¹):</p>
@@ -404,4 +423,4 @@ baseDatosTemas["tema4"] = {
             ]
         }
     }
-};
+}
