@@ -17,7 +17,7 @@ baseDatosTemas["tema6"] = {
                 },
                 {
                     titulo: "Aceleración centrípeta y velocidad orbital de la Luna (Act. 7)",
-                    enunciado: `¿Cuál es el valor de la aceleración centrípeta que la fuerza de la gravedad de la Tierra produce en la Luna? Calcula la velocidad orbital de la Luna.<br> <em>Datos: M<sub>Tierra</sub> = 5,97·10²⁴ kg; r<sub>órbita</sub> = 384 000 km; G = 6,67·10⁻¹¹ N·m²·kg⁻².</em> <br> <strong>Solución: a<sub>c</sub> = 0,0027 m/s²; v = 1018 m/s.</strong>`,
+                    enunciado: `¿Cuál es el valor de la aceleración centrípeta que la fuerza de la gravedad de la Tierra produce en la Luna? Calcula la velocidad orbital de la Luna.<br> <em>Datos: M<sub>Tierra</sub> = 5,97·10²⁴ kg; r<sub>órbita</sub> = 384 000 km; G = 6,67·10⁻¹¹ N·m²·kg⁻².</em> <br><img src='img/ejemplo7_aceleracion_centripeta_Tierra-Luna.png' alt='La Luna en órbita alrededor de la Tierra' style='width: 35%; height: auto'><br> <strong>Solución: a<sub>c</sub> = 0,0027 m/s²; v = 1018 m/s.</strong>`,
                     solucion: `<div class='paso'> <p>La aceleración centrípeta coincide con la aceleración de la gravedad a esa distancia:</p> <p>a<sub>c</sub> = G · M<sub>T</sub> / r² = (6,67·10⁻¹¹ · 5,97·10²⁴) / (3,84·10⁸)² = <strong>0,0027 m/s²</strong>.</p> <p>La velocidad orbital se calcula como:</p> <p>v = √(a<sub>c</sub> · r) = √(0,0027 · 3,84·10⁸) = <strong>1018 m/s</strong>.</p> </div>`
                 },
                 {
@@ -52,13 +52,13 @@ baseDatosTemas["tema6"] = {
             problemas: [
                 {
                     titulo: "Tronco de pirámide de acero (Act. 11)",
-                    enunciado: `Un tronco de pirámide de acero (d = 7,85 g/cm³) tiene un volumen de 122 cm³. Se desea apoyarlo sobre un material que se deforma si se ejerce una presión superior a 4 000 Pa. ¿Sobre cuál de sus bases (cuadradas de 4 cm y 6 cm de lado) debe apoyarse para evitar la deformación? <br> <strong>Solución: Sobre la base inferior (la de 6 cm de lado), ya que ejerce 2611 Pa.</strong>`,
+                    enunciado: `Un tronco de pirámide de acero (d = 7,85 g/cm³) tiene un volumen de 122 cm³. Se desea apoyarlo sobre un material que se deforma si se ejerce una presión superior a 4 000 Pa. ¿Sobre cuál de sus bases (cuadradas de 4 cm y 6 cm de lado) debe apoyarse para evitar la deformación? <br><img src='img/ejemplo11_tronco_de_piramide.png' alt='Tronco de pirámide con bases de 4 cm y 6 cm' style='width: 20%; height: auto'><br> <strong>Solución: Sobre la base inferior (la de 6 cm de lado), ya que ejerce 2611 Pa.</strong>`,
                     solucion: `<div class='paso'> <p>Masa: m = d·V = 7,85 · 122 = 957,7 g = 0,96 kg. Peso: P = 0,96 · 9,8 = 9,4 N.</p> <p>Base inferior (6 cm): S = 36 cm² = 3,6·10⁻³ m². P = 9,4 / 3,6·10⁻³ = 2611 Pa.</p> <p>Base superior (4 cm): S = 16 cm² = 1,6·10⁻³ m². P = 9,4 / 1,6·10⁻³ = 5875 Pa.</p> <p>Debe apoyarse sobre la <strong>base inferior</strong> (la de 6 cm) para no superar los 4000 Pa.</p> </div>`
                 },
                 {
                     titulo: "Presión en un embalse (Ejemplo resuelto 12)",
                     enunciado: `Calcula la presión existente en un embalse a una profundidad de 3 m y de 20 m. Usa estos valores para diseñar la pared de la presa del embalse.<br> <em>Dato: d<sub>agua</sub> = 1000 kg/m³.</em> <br> <strong>Solución: P<sub>3m</sub> = 29 400 Pa; P<sub>20m</sub> = 196 000 Pa. La pared debe ser más gruesa en la base.</strong>`,
-                    solucion: `<div class='paso'> <p>Aplicando el principio fundamental de la hidrostática (P = d·g·h):</p> <p>P<sub>3m</sub> = 1000 · 9,8 · 3 = <strong>29 400 Pa</strong>.</p> <p>P<sub>20m</sub> = 1000 · 9,8 · 20 = <strong>196 000 Pa</strong>.</p> <p>La pared del embalse debe ser más gruesa en la base, ya que la presión aumenta con la profundidad.</p> </div>`
+                    solucion: `<div class='paso'> <p>Aplicando el principio fundamental de la hidrostática (P = d·g·h):</p> <p>P<sub>3m</sub> = 1000 · 9,8 · 3 = <strong>29 400 Pa</strong>.</p> <p>P<sub>20m</sub> = 1000 · 9,8 · 20 = <strong>196 000 Pa</strong>.</p> <p>La pared del embalse debe ser más gruesa en la base, ya que la presión aumenta con la profundidad.</p> <p><img src='img/ejemplo12_presa_presion_y_espesor.png' alt='Presa más gruesa en la base' style='width: 35%; height: auto'></p> </div>`
                 },
                 {
                     titulo: "Presión sobre un buzo (Act. 25)",
@@ -72,7 +72,7 @@ baseDatosTemas["tema6"] = {
                 },
                 {
                     titulo: "Peso aparente en el agua (Ejemplo resuelto 15)",
-                    enunciado: `Calcula el peso aparente de un cuerpo de 8 kg y 500 mL de volumen al sumergirlo en agua. <br> <strong>Solución: 73,5 N.</strong>`,
+                    enunciado: `Calcula el peso aparente de un cuerpo de 8 kg y 500 mL de volumen al sumergirlo en agua. <br><img src='img/ejemplo15_peso_aparente_dinamometro.png' alt='Cuerpo sumergido colgado de un dinamómetro' style='width: 10%; height: auto'><br> <strong>Solución: 73,5 N.</strong>`,
                     solucion: `<div class='paso'> <p>El peso aparente es la diferencia entre el peso real y el empuje:</p> <p>P<sub>aparente</sub> = P - E = m·g - d<sub>agua</sub>·V·g</p> <p>P<sub>aparente</sub> = 8 · 9,8 - 1 · 0,5 · 9,8 = 78,4 - 4,9 = <strong>73,5 N</strong>.</p> </div>`
                 },
                 {
@@ -82,7 +82,7 @@ baseDatosTemas["tema6"] = {
                 },
                 {
                     titulo: "Elevador hidráulico (Ejemplo resuelto 16)",
-                    enunciado: `Un elevador hidráulico posee un pistón pequeño de radio 2 cm y uno mayor de radio 20 cm. ¿Qué fuerza debe aplicarse con el líquido para elevar un vehículo de 2 000 kg? <br> <strong>Solución: 196 N.</strong>`,
+                    enunciado: `Un elevador hidráulico posee un pistón pequeño de radio 2 cm y uno mayor de radio 20 cm. ¿Qué fuerza debe aplicarse con el líquido para elevar un vehículo de 2 000 kg? <br><img src='img/ejemplo16_elevador_hidraulico_de_coches.png' alt='Elevador hidráulico de coches' style='width: 15%; height: auto'><br> <strong>Solución: 196 N.</strong>`,
                     solucion: `<div class='paso'> <p>Aplicando el principio de Pascal (F₁/A₁ = F₂/A₂):</p> <p>F₂ (peso del coche) = 2000 · 9,8 = 19 600 N.</p> <p>A₁ = π · 2² = 4π cm²; A₂ = π · 20² = 400π cm².</p> <p>F₁ = F₂ · (A₁ / A₂) = 19 600 · (4π / 400π) = <strong>196 N</strong>.</p> </div>`
                 },
                 {

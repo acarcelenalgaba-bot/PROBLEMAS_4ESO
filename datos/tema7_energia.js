@@ -52,7 +52,7 @@ baseDatosTemas["tema7"] = {
             problemas: [
                 {
                     titulo: "Trabajo con fuerza inclinada (Ejemplo resuelto 5)",
-                    enunciado: `Calcula el trabajo realizado al mover un objeto de 300 g si lo queremos desplazar 1,5 m aplicando una fuerza de 6 N primero horizontal y después con una inclinación de 30° respecto a la horizontal. <br> <strong>Solución: Horizontal: 9 J; Inclinada 30°: 7,79 J.</strong>`,
+                    enunciado: `Calcula el trabajo realizado al mover un objeto de 300 g si lo queremos desplazar 1,5 m aplicando una fuerza de 6 N primero horizontal y después con una inclinación de 30° respecto a la horizontal. <br><img src='img/ejemplo5_trabajo_fuerza_a_30_grados.png' alt='Fuerza de 6 N con una inclinación de 30°' style='width: 35%; height: auto'><br> <strong>Solución: Horizontal: 9 J; Inclinada 30°: 7,79 J.</strong>`,
                     solucion: `<div class='paso'> <p><strong>Fuerza horizontal:</strong> W = F·Δx·cos 0° = 6 · 1,5 · 1 = <strong>9 J</strong>.</p> <p><strong>Fuerza inclinada 30°:</strong> W = F·Δx·cos 30° = 6 · 1,5 · 0,866 = <strong>7,79 J</strong>.</p> </div>`
                 },
                 {
@@ -67,18 +67,18 @@ baseDatosTemas["tema7"] = {
                 },
                 {
                     titulo: "Velero impulsado por el viento (Ejemplo resuelto 9)",
-                    enunciado: `Un velero de 1500 kg de masa se mueve a 10 m·s⁻¹ cuando comienza a soplar un fuerte viento que realiza una fuerza de 60 N con un ángulo de 30° con la horizontal. Este viento sopla durante 500 metros. ¿Cuál es la velocidad del velero al final de ese recorrido? <br> <strong>Solución: 11,6 m/s.</strong>`,
+                    enunciado: `Un velero de 1500 kg de masa se mueve a 10 m·s⁻¹ cuando comienza a soplar un fuerte viento que realiza una fuerza de 60 N con un ángulo de 30° con la horizontal. Este viento sopla durante 500 metros. ¿Cuál es la velocidad del velero al final de ese recorrido? <br><img src='img/ejemplo9_velero_fuerza_del_viento.png' alt='Velero con la fuerza del viento a 30°' style='width: 25%; height: auto'><br> <strong>Solución: 11,6 m/s.</strong>`,
                     solucion: `<div class='paso'> <p>Aplicamos el balance de energía: E<sub>i</sub> + W<sub>viento</sub> = E<sub>f</sub>.</p> <p>½·m·v<sub>i</sub>² + F·Δx·cos 30° = ½·m·v<sub>f</sub>²</p> <p>v<sub>f</sub> = √(v<sub>i</sub>² + 2·F·Δx·cos 30° / m)</p> <p>v<sub>f</sub> = √(100 + 2·60·500·0,866 / 1500) = <strong>11,6 m/s</strong>.</p> </div>`
                 },
                 {
                     titulo: "Sofá que se desliza hasta detenerse (Ejemplo resuelto 10)",
-                    enunciado: `Hacemos deslizar un sofá de 80 kg por el suelo con una velocidad de 1,5 m·s⁻¹. El coeficiente de rozamiento con el suelo es de μ = 0,1. Justifica las transformaciones energéticas que han ocurrido y la distancia recorrida por el sofá hasta detenerse. <br> <strong>Solución: 1,15 m.</strong>`,
+                    enunciado: `Hacemos deslizar un sofá de 80 kg por el suelo con una velocidad de 1,5 m·s⁻¹. El coeficiente de rozamiento con el suelo es de μ = 0,1. Justifica las transformaciones energéticas que han ocurrido y la distancia recorrida por el sofá hasta detenerse. <br><img src='img/ejemplo10_sofa_frenado_por_rozamiento.png' alt='Sofá frenado por el rozamiento' style='width: 50%; height: auto'><br> <strong>Solución: 1,15 m.</strong>`,
                     solucion: `<div class='paso'> <p>La energía cinética inicial se disipa por el trabajo de rozamiento.</p> <p>E<sub>i</sub> + W<sub>roz</sub> = 0 ⇒ ½·m·v² - F<sub>roz</sub>·Δx = 0</p> <p>F<sub>roz</sub> = μ·m·g = 0,1·80·9,8 = 78,4 N.</p> <p>Δx = ½·m·v² / F<sub>roz</sub> = ½·80·(1,5)² / 78,4 = <strong>1,15 m</strong>.</p> </div>`
                 },
                 {
                     titulo: "Pelota que pierde energía en cada bote (Act. 31)",
-                    enunciado: `Dejamos caer una pelota de 80 g de masa desde una altura de 250 cm. En cada bote, la pelota pierde un 20 % de su energía en forma de calor. Calcula la altura del segundo bote de la pelota. <br> <strong>Solución: 1,6 m.</strong>`,
-                    solucion: `<div class='paso'> <p>Energía inicial: E<sub>i</sub> = m·g·h = 0,08·9,8·2,5 = 1,96 J.</p> <p>Tras el 1º bote: E = 0,8·1,96 = 1,568 J ⇒ h₁ = 1,568 / (0,08·9,8) = 2 m.</p> <p>Tras el 2º bote: E = 0,8·1,568 = 1,254 J ⇒ h₂ = 1,254 / (0,08·9,8) = <strong>1,6 m</strong>.</p> </div>`
+                    enunciado: `Dejamos caer una pelota de 80 g de masa desde una altura de 250 cm. En cada bote, la pelota pierde un 20 % de su energía en forma de calor. Calcula la altura del segundo bote de la pelota. <br><img src='img/botes_de_una_pelota_perdida_de_altura.png' alt='Pelota que pierde altura en cada bote' style='width: 25%; height: auto'><br> <strong>Solución: 1,6 m.</strong>`,
+                    solucion: `<div class='paso'> <p>Energía inicial: E<sub>i</sub> = m·g·h₁ = 0,08·9,8·2,5 = 1,96 J.</p> <p>Tras el 1º bote: E = 0,8·1,96 = 1,568 J ⇒ h₂ = 1,568 / (0,08·9,8) = 2 m.</p> <p>Tras el 2º bote: E = 0,8·1,568 = 1,254 J ⇒ h₃ = 1,254 / (0,08·9,8) = <strong>1,6 m</strong>.</p> </div>`
                 },
                 {
                     titulo: "Dron impulsado por su motor (Act. 30)",
@@ -88,7 +88,7 @@ baseDatosTemas["tema7"] = {
                 {
                     titulo: "Cuerpo que cae con fricción del aire (Act. final 4)",
                     enunciado: `Un cuerpo de 120 g de masa cae libremente desde una altura de 15 m y llega al suelo a una velocidad de 10 m·s⁻¹. ¿Qué fuerza de fricción ha ejercido el aire sobre este cuerpo si consideramos un valor constante para esta fuerza? <br> <strong>Solución: 0,78 N.</strong>`,
-                    solucion: `<div class='paso'> <p>E<sub>i</sub> + W<sub>fricción</sub> = E<sub>f</sub></p> <p>m·g·h - F<sub>r</sub>·h = ½·m·v²</p> <p>0,12·9,8·15 - F<sub>r</sub>·15 = ½·0,12·10²</p> <p>17,64 - 15·F<sub>r</sub> = 6 ⇒ F<sub>r</sub> = 11,64 / 15 = <strong>0,78 N</strong>.</p> <p>(Según soluciones del libro: F ≈ 49 N considerando otro planteamiento; aquí se muestra el procedimiento general.)</p> </div>`
+                    solucion: `<div class='paso'> <p>E<sub>i</sub> + W<sub>fricción</sub> = E<sub>f</sub></p> <p>m·g·h - F<sub>r</sub>·h = ½·m·v²</p> <p>0,12·9,8·15 - F<sub>r</sub>·15 = ½·0,12·10²</p> <p>17,64 - 15·F<sub>r</sub> = 6 ⇒ F<sub>r</sub> = 11,64 / 15 = <strong>0,78 N</strong>.</p> </div>`
                 }
             ]
         },
@@ -97,7 +97,7 @@ baseDatosTemas["tema7"] = {
             problemas: [
                 {
                     titulo: "Potencia de un montacargas (Ejemplo resuelto 11)",
-                    enunciado: `Un montacargas consigue elevar un peso de 500 kg hasta una altura de 18 m y tarda un tiempo de 35 s en realizar el proceso. <br> a) Calcula la potencia del montacargas en vatios. <br> b) Calcula la potencia en caballos de vapor. <br> <strong>Solución: a) 2520 W; b) 3,43 CV.</strong>`,
+                    enunciado: `Un montacargas consigue elevar un peso de 500 kg hasta una altura de 18 m y tarda un tiempo de 35 s en realizar el proceso. <br> a) Calcula la potencia del montacargas en vatios. <br> b) Calcula la potencia en caballos de vapor. <br><img src='img/ejemplo11_carretilla_elevadora.png' alt='Montacargas que eleva una carga' style='width: 15%; height: auto'><br> <strong>Solución: a) 2520 W; b) 3,43 CV.</strong>`,
                     solucion: `<div class='paso'> <p>a) W = ΔE<sub>p</sub> = m·g·h = 500·9,8·18 = 88 200 J.</p> <p>P = W / t = 88 200 / 35 = <strong>2520 W</strong>.</p> <p>b) P = 2520 / 735,5 = <strong>3,43 CV</strong>.</p> </div>`
                 },
                 {
@@ -148,7 +148,7 @@ baseDatosTemas["tema7"] = {
                 {
                     titulo: "De hielo a vapor (Ejemplo resuelto 15)",
                     enunciado: `Calentamos 100 g de hielo a -10 °C hasta obtener vapor de agua a 160 °C. Calcula la cantidad de energía necesaria para realizar dicho proceso. <br> <strong>Solución: 312 870 J.</strong>`,
-                    solucion: `<div class='paso'> <p><strong>Q₁</strong> (hielo -10 → 0 °C): 0,1·2090·10 = 2090 J.</p> <p><strong>Q₂</strong> (fusión): 0,1·334 400 = 33 440 J.</p> <p><strong>Q₃</strong> (agua 0 → 100 °C): 0,1·4180·100 = 41 800 J.</p> <p><strong>Q₄</strong> (vaporización): 0,1·2 245 000 = 224 500 J.</p> <p><strong>Q₅</strong> (vapor 100 → 160 °C): 0,1·1840·60 = 11 040 J.</p> <p>Q<sub>total</sub> = 2090 + 33 440 + 41 800 + 224 500 + 11 040 = <strong>312 870 J</strong>.</p> </div>`
+                    solucion: `<div class='paso'> <p><strong>Q₁</strong> (hielo -10 → 0 °C): 0,1·2090·10 = 2090 J.</p> <p><strong>Q₂</strong> (fusión): 0,1·334 400 = 33 440 J.</p> <p><strong>Q₃</strong> (agua 0 → 100 °C): 0,1·4180·100 = 41 800 J.</p> <p><strong>Q₄</strong> (vaporización): 0,1·2 245 000 = 224 500 J.</p> <p><strong>Q₅</strong> (vapor 100 → 160 °C): 0,1·1840·60 = 11 040 J.</p> <p>Q<sub>total</sub> = 2090 + 33 440 + 41 800 + 224 500 + 11 040 = <strong>312 870 J</strong>.</p> <p><img src='img/ejemplo15_grafica_T-t_curva_de_calentamiento_del_agua.png' alt='Gráfica temperatura-tiempo del calentamiento' style='width: 60%; height: auto'></p> </div>`
                 },
                 {
                     titulo: "Transformar agua líquida en vapor (Act. 44)",
