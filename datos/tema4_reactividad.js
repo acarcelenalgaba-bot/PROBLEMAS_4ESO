@@ -112,7 +112,8 @@ baseDatosTemas["tema4"] = {
                             <tr><td>E</td><td>24</td><td>12</td></tr>
                             <tr><td>F</td><td>128</td><td>64</td></tr>
                         </tbody>
-                    </table>`,
+                    </table> 
+                    <br> <strong>Solución: Aparecen tres compuestos diferentes: uno formado en los experimentos A, E y F; otro en los experimentos B y D; y un tercero en el experimento C.</strong>`,
                     solucion: `
                         <div class='paso'>
                             <p>Calculamos la relación m<sub>O</sub> / m<sub>S</sub> en cada experimento (Ley de las proporciones definidas):</p>
